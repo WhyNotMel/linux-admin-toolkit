@@ -43,16 +43,9 @@ Output:
 Всего sudo событий: 170
 Событий с session: 526
 Последние 10 строк логов:
-2026-05-23T22:59:47.592963+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-23T23:03:06.511187+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' -e sudo -e 'session opened' -e 'session closed' /var/log/auth.log
-2026-05-23T23:19:56.363709+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-23T23:19:56.504006+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-23T23:24:06.833354+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-23T23:24:06.921169+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-25T02:10:33.808421+00:00 sysadmin-lab sudo:      mel : TTY=pts/0 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-25T02:10:33.896782+00:00 sysadmin-lab sudo:      mel : TTY=pts/0 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-2026-05-25T02:50:02.337330+00:00 sysadmin-lab sudo:      mel : TTY=pts/0 ; PWD=/home/mel/career-labs/linux-admin-toolkit ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
-
+2026-05-25 02:45:47 HOST sudo: USER : TTY=pts/0 ; PWD=/home/USER/project/scripts ; USER=root ; COMMAND=/usr/bin/grep ...
+2026-05-25 02:46:18 HOST sudo: USER : TTY=pts/0 ; PWD=/home/USER/project/scripts ; USER=root ; COMMAND=/usr/bin/grep ...
+[OTHER LOGS]
 
 === backup_rotate.sh ===
 Command:
