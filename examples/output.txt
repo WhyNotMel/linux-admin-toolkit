@@ -1,0 +1,68 @@
+=== check_disk.sh ===
+Command:
+bash scripts/check_disk.sh 80
+
+Output:
+Запускается проверка раздела...
+Текущий процент в root: 11
+Указанный максимальный лимит: 80
+[0] Система в порядке
+
+
+=== check_services.sh ===
+Command:
+bash scripts/check_services.sh ssh ufw
+
+Output:
+Запускается проверка сервисов...
+Сервис ssh: active
+Сервис ufw: active
+[0] Все сервисы сейчас активны
+
+
+=== check_updates.sh ===
+Command:
+bash scripts/check_updates.sh
+
+Output:
+Запускается проверка обновлений...
+[sudo] password for mel:
+Доступно обновлений: 1
+snapd/noble-updates 2.75.2+ubuntu24.04 amd64 [upgradable from: 2.74.1+ubuntu24.04.4]/n
+[2] Доступны обновления
+
+
+=== parse_auth_log.sh ===
+Command:
+bash scripts/parse_auth_log.sh
+
+Output:
+Запускается проверка логов...
+Источник логов: /var/log/auth.log
+Всего failed login событий: 9
+Всего sudo событий: 170
+Событий с session: 526
+Последние 10 строк логов:
+2026-05-23T22:59:47.592963+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-23T23:03:06.511187+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' -e sudo -e 'session opened' -e 'session closed' /var/log/auth.log
+2026-05-23T23:19:56.363709+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-23T23:19:56.504006+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-23T23:24:06.833354+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-23T23:24:06.921169+00:00 sysadmin-lab sudo:      mel : TTY=pts/1 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-25T02:10:33.808421+00:00 sysadmin-lab sudo:      mel : TTY=pts/0 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-25T02:10:33.896782+00:00 sysadmin-lab sudo:      mel : TTY=pts/0 ; PWD=/home/mel/career-labs/linux-admin-toolkit/scripts ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+2026-05-25T02:50:02.337330+00:00 sysadmin-lab sudo:      mel : TTY=pts/0 ; PWD=/home/mel/career-labs/linux-admin-toolkit ; USER=root ; COMMAND=/usr/bin/grep -e failed -e 'Failed password' -e 'authentication failure' /var/log/auth.log
+
+
+=== backup_rotate.sh ===
+Command:
+bash scripts/backup_rotate.sh ./backup-in ./backup-to 5
+
+Output:
+Запускается алгоритм создания бэкапа...
+Создание бэкапа папки 'backup-in'...
+Бэкап './backup-to/backup-in.2026-05-25_05-57-40.tar.gz' создан
+Запускается проверка лимита бэкапов...
+Будут удалены следующие файлы:
+./backup-to/backup-in.2026-05-25_05-57-22.tar.gz
+Алгоритм создания бэкапа окончен

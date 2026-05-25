@@ -26,7 +26,7 @@ fi
 
 # Проверка backup directory
 if [[ ! -e "$BACKUP_DIR" ]]; then
-	touch "$BACKUP_DIR"
+	mkdir "$BACKUP_DIR"
 	echo "Бэкап-папка '"$BACKUP_DIR"' создана"
 fi
 
